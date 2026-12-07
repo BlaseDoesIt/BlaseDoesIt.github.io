@@ -1,21 +1,524 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Kosai Alhafez | Business systems developer</title>
-<meta name="description" content="I automate the manual work in your business: custom Odoo modules and apps for phone and desktop.">
-<meta property="og:title" content="Kosai Alhafez | Business systems developer">
-<meta property="og:description" content="I automate the manual work in your business: custom Odoo modules and apps for phone and desktop.">
-<meta property="og:image" content="https://blasedoesit.com/img/og.jpg?v=2">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blase Does It | Rental systems developer</title>
+<meta name="description" content="Kosai Alhafez, audiovisual rental systems developer: online booking sites, rental management systems, apps and Odoo modules, in Arabic and English.">
+<link rel="canonical" href="https://blasedoesit.com/">
+<link rel="alternate" hreflang="en" href="https://blasedoesit.com/">
+<link rel="alternate" hreflang="ar" href="https://blasedoesit.com/?lang=ar">
+<link rel="alternate" hreflang="x-default" href="https://blasedoesit.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blase Does It">
+<meta property="og:url" content="https://blasedoesit.com/">
+<meta property="og:title" content="Blase Does It | Rental systems developer">
+<meta property="og:description" content="Kosai Alhafez, audiovisual rental systems developer: online booking sites, rental management systems, apps and Odoo modules, in Arabic and English.">
+<meta property="og:image" content="https://blasedoesit.com/img/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://blasedoesit.com/global/">
-<meta http-equiv="refresh" content="0; url=/global/">
-<script>location.replace((new URLSearchParams(location.search).get("lang") === "ar" ? "/gulf/?lang=ar" : "/global/") + location.hash)</script>
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=24">
+<link rel="stylesheet" href="/site.css?v=1">
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body style="background:#000;color:#ccc;font-family:sans-serif">
-<p><a href="/global/" style="color:#fff">Kosai Alhafez</a></p>
+<body>
+
+<!-- GitHub mark, used by every GitHub link -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gh" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></symbol>
+</svg>
+
+<!-- floating pill nav -->
+<header class="dock">
+  <nav class="pill" aria-label="Main">
+    <a class="brand" href="#top"><span class="bmark" aria-hidden="true"><i class="cig"></i><i class="smoke"><b></b><b></b><b></b></i><i class="gl"></i></span><span>Blase Does It</span></a>
+    <div class="links">
+      <a href="#ettenda" data-i18n="nav_ettenda">Ettenda</a>
+      <a href="#work" data-i18n="nav_work">Work</a>
+      <a href="#why" data-i18n="nav_why">Why me</a>
+      <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    </div>
+    <div class="langmenu">
+      <button class="langbtn" id="langBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langList">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg>
+        <span data-i18n="lang">Language</span>
+        <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+      </button>
+      <ul class="langlist" id="langList" role="menu" hidden>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="en" lang="en">English</button></li>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="ar" lang="ar">العربية</button></li>
+      </ul>
+    </div>
+    <a class="btn solid sm" href="https://cal.com/kosai/15min" target="_blank" rel="noopener" data-i18n="nav_cta">Book a call</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero2">
+    <div class="wrap">
+      <h1 class="display rv" data-i18n="h1">The tech guy you can <em>depend on</em> for your rental business.</h1>
+      <p class="kicker rv"><span data-i18n="h_name">Kosai Alhafez</span><i aria-hidden="true"></i><span data-i18n="lead">Audiovisual rental systems developer</span></p>
+      <ul class="hero-stats rv">
+        <li><b><span class="count" data-to="3" data-pre="+">+3</span></b><span data-i18n="hs1">years of experience with system development</span></li>
+        <li><b><span class="count" data-to="8">8</span></b><span data-i18n="hs2">projects</span></li>
+        <li><b><span class="count" data-to="2">2</span></b><span data-i18n="hs3">clients</span></li>
+      </ul>
+      <div class="hero-ctas rv">
+        <a class="rlink" href="#work"><span class="rl-ico">+</span><span data-i18n="cta_work">My projects</span></a>
+        <a class="btn solid" href="https://cal.com/kosai/15min" target="_blank" rel="noopener" data-i18n="cta_call">Book a free 15 min call</a>
+      </div>
+      <ul class="strip rv" aria-label="Where my systems run">
+        <li data-i18n="st_1">Sokoon Rental House</li>
+        <li>Ettenda</li>
+        <li data-i18n="st_3">Sokoon Finance</li>
+        <li>Odoo 19 Enterprise</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Ettenda -->
+  <section id="ettenda">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="label" data-i18n="s2_eye">What I do</p>
+          <h2 data-i18n="s2_h">Co-founder of Ettenda</h2>
+        </div>
+        <a class="rlink" href="https://ettenda.com" target="_blank" rel="noopener"><span class="rl-ico">↗</span><span>ettenda.com</span></a>
+      </div>
+      <div class="ett-grid">
+        <div class="ett-text rv">
+          <p class="big" data-i18n="s2_p1">The tech guy behind Ettenda: built the platform, running its backend and management.</p>
+          <p data-i18n="s2_p2">Supplies delivery platform: order by phone, see the price and arrival time first, delivered to a pinned location on the map.</p>
+          <ul class="langs" aria-label="Languages"><li>TypeScript</li><li>SQL</li><li>CSS</li></ul>
+          <!-- small technical map: lines are drawn by site.js from data-to -->
+          <div class="map" id="map">
+            <svg class="map-lines" aria-hidden="true"></svg>
+            <p class="map-h" data-i18n="map_h">How the platform operates</p>
+            <div class="mrow apps">
+              <span class="mnode" id="n-shop" data-to="n-hub" style="--i:0" data-i18n="m1_t">Customer app</span>
+              <span class="mnode" id="n-admin" data-to="n-hub" style="--i:1" data-i18n="m3_t">Admin panel</span>
+            </div>
+            <span class="mnode hub" id="n-hub" data-to="n-db n-math n-auth n-photos" style="--i:2" data-i18n="m0_t">Backend</span>
+            <div class="mrow parts">
+              <span class="mnode" id="n-db" style="--i:3" data-i18n="m4_t">Database</span>
+              <span class="mnode" id="n-math" style="--i:4" data-i18n="m5_t">Order math</span>
+              <span class="mnode" id="n-auth" style="--i:5" data-i18n="m6_t">Sign-in</span>
+              <span class="mnode" id="n-photos" style="--i:6" data-i18n="m7_t">Photos</span>
+            </div>
+            <p class="map-note" data-i18n="map_note">Both apps talk to one backend. Prices, totals and who sees what are decided there, never on the phone.</p>
+          </div>
+        </div>
+        <div class="phones rv">
+          <figure class="phone"><img src="/img/ettenda-welcome-en.webp" data-src-ar="/img/ettenda-welcome-ar.webp" alt="Ettenda welcome page" width="600" height="1298" loading="lazy"></figure>
+          <figure class="phone low"><img src="/img/ettenda-shop-en.webp" data-src-ar="/img/ettenda-shop-ar.webp" alt="Ettenda shop" width="600" height="1298" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sokoon Finance -->
+  <section id="finance">
+    <div class="wrap fin-grid">
+      <div class="rv">
+        <p class="label" data-i18n="s3_eye">Also</p>
+        <h2 data-i18n="s3_h">Developer of sokoonfinance.com</h2>
+        <p class="big" data-i18n="s3_p1">Built sokoonfinance.com in Arabic and English. The tech guy behind it.</p>
+        <p data-i18n="s3_p2">Apps and Odoo modules for the clients Sokoon Finance sets up systems for.</p>
+        <ul class="langs" aria-label="Languages"><li>HTML</li><li>CSS</li><li>Python</li></ul>
+        <div class="co-links">
+          <a class="chip-link" href="https://www.sokoonfinance.com" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><span>sokoonfinance.com</span><i>↗</i></a>
+        </div>
+      </div>
+      <a class="logo-tile rv" href="https://www.sokoonfinance.com" target="_blank" rel="noopener" aria-label="sokoonfinance.com">
+        <img src="/img/sokoon-finance-logo.webp" alt="Sokoon Finance logo" width="480" height="486" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <!-- projects -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="label" data-i18n="s4_eye">Work</p>
+          <h2 data-i18n="s4_h">Projects built</h2>
+        </div>
+        <a class="rlink" href="https://github.com/BlaseDoesIt" target="_blank" rel="noopener"><span class="rl-ico"><svg class="gh-i" aria-hidden="true"><use href="#gh"/></svg></span><span data-i18n="s4_link">Source on GitHub</span></a>
+      </div>
+      <p class="sub rv" data-i18n="s4_sub">Most built for Sokoon Rental House: camera and media equipment rental, 52 employees, 80+ orders a month, Odoo 19.</p>
+
+      <div class="pgrid">
+        <article class="pbox rv">
+          <div class="pshots">
+            <img class="main" src="/img/rentory-app-desktop.webp" alt="Rentory app on a computer" width="1400" height="880" loading="lazy">
+            <figure class="phone mini"><img src="/img/rentory-app-phone-order.webp" alt="Rentory app on a phone" width="780" height="1688" loading="lazy"></figure>
+          </div>
+          <div class="pbody">
+            <div class="ptop"><h3 data-i18n="p1_t">Rentory app</h3><span class="tag" data-i18n="lic_open">Open-source</span></div>
+            <p data-i18n="p1_d">Rental app for Android, iPhone, Windows and Mac: orders booked, picked up and returned line by line, no unit booked twice, signed pickup checklists and automatic late fees, on its own backend or connected to Odoo 19.</p>
+            <div class="pfoot">
+              <ul class="langs" aria-label="Languages"><li>Dart</li><li>SQL</li></ul>
+              <a class="gh" href="https://github.com/BlaseDoesIt/rentory-app" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="pbox rv">
+          <div class="pshots">
+            <img class="main" src="/img/rentory-assets.webp" alt="Odoo Rentory equipment view" width="1400" height="787" loading="lazy">
+            <img class="side" src="/img/rentory-serials.webp" alt="Odoo Rentory serial numbers of one camera" width="1255" height="817" loading="lazy">
+          </div>
+          <div class="pbody">
+            <div class="ptop"><h3>Odoo Rentory</h3><span class="tag" data-i18n="lic_closed">Closed-source</span></div>
+            <p data-i18n="p2_d">Rental and equipment app inside Odoo 19 tracking 800+ units by serial, with status, location, rental history and revenue, deposits and automatic late fees; launched on 1 August 2026, no customer request lost since.</p>
+            <div class="pfoot">
+              <ul class="langs" aria-label="Languages"><li>Python</li><li>JavaScript</li><li>SCSS</li></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <details class="others rv">
+        <summary><span class="o-t" data-i18n="others">Other projects</span><span class="o-n">4</span><span class="rl-ico" aria-hidden="true">+</span></summary>
+        <div class="olist">
+          <div class="orow">
+            <h4 data-i18n="o1_t">Attendance Shift Guard</h4>
+            <p data-i18n="o1_d">Odoo attendance add-on for 50 employees: GPS geofence check-in, personal shifts, reminders every 30 minutes and manager-approved overtime, replacing a WhatsApp attendance group.</p>
+            <div class="ometa"><ul class="langs" aria-label="Languages"><li>Python</li><li>JavaScript</li></ul><span class="tag" data-i18n="lic_open">Open-source</span><a class="gh" href="https://github.com/BlaseDoesIt/odoo-attendance-shift-guard" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></div>
+          </div>
+          <div class="orow">
+            <h4 data-i18n="o2_t">Revenue analytics</h4>
+            <p data-i18n="o2_d">Live Odoo reports of the most rented products and paid revenue by month, category, customer and serial, on fast SQL views.</p>
+            <div class="ometa"><ul class="langs" aria-label="Languages"><li>Python</li><li>SQL</li></ul><span class="tag" data-i18n="lic_open">Open-source</span><a class="gh" href="https://github.com/BlaseDoesIt/odoo-rental-revenue-analytics" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></div>
+          </div>
+          <div class="orow">
+            <h4 data-i18n="o3_t">Customer discounts</h4>
+            <p data-i18n="o3_d">A fixed discount per customer, applied automatically to every line of their Odoo 19 rental orders.</p>
+            <div class="ometa"><ul class="langs" aria-label="Languages"><li>Python</li></ul><span class="tag" data-i18n="lic_open">Open-source</span><a class="gh" href="https://github.com/BlaseDoesIt/odoo-rental-customer-discount" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></div>
+          </div>
+          <div class="orow">
+            <h4 data-i18n="o4_t">Custom invoices and vouchers</h4>
+            <p data-i18n="o4_d">Invoices and vouchers printed straight from Odoo in the company's design, amount in words: 2 minutes per document instead of an hour.</p>
+            <div class="ometa"><ul class="langs" aria-label="Languages"><li>Python</li><li>XML</li></ul><span class="tag" data-i18n="lic_open">Open-source</span><a class="gh" href="https://github.com/BlaseDoesIt/odoo-arabic-invoices-vouchers" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- why me -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="label" data-i18n="why_eye">Why me</p>
+          <h2 data-i18n="why_h">Why work with me</h2>
+        </div>
+      </div>
+      <div class="why3">
+        <div class="card box rv">
+          <span class="no">01</span>
+          <h3 data-i18n="y1h">Easy and clear to use</h3>
+          <p data-i18n="y1p">Apps and websites built around how your business works, on phone and computer. Training for your team included.</p>
+          <span class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="13" height="9.5" rx="1.5"/><path d="M6 17h6M9 13.5V17"/><rect x="16.5" y="8" width="5" height="10.5" rx="1.2"/><path d="M18.6 16.4h.8"/></svg></span>
+        </div>
+        <div class="card box rv">
+          <span class="no">02</span>
+          <h3 data-i18n="y2h">Bug and security fixes</h3>
+          <p data-i18n="y2p">Included in the monthly plan: security updates, bug fixes, daily backups, and changes.</p>
+          <span class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.6 5.2a4.6 4.6 0 0 0-5.9 5.9l-5.4 5.4a1.9 1.9 0 0 0 2.7 2.7l5.4-5.4a4.6 4.6 0 0 0 5.9-5.9l-2.7 2.7-2.4-.5-.5-2.4z"/></svg></span>
+        </div>
+        <div class="card box rv">
+          <span class="no">03</span>
+          <h3 data-i18n="y3h">Secure against misuse</h3>
+          <p data-i18n="y3p">Rules enforced on the server, not only on screen: each user sees only their own data, totals calculated by the system, staff pages check who is signed in. Security reinforced.</p>
+          <span class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8 19.5 6v5.6c0 4.5-3.1 8.1-7.5 9.8-4.4-1.7-7.5-5.3-7.5-9.8V6z"/><path d="m8.6 12.1 2.4 2.4 4.5-4.6"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonial -->
+  <section id="words" class="words">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="label" data-i18n="tm_eye">In their words</p>
+          <h2 data-i18n="tm_h">What they said about me</h2>
+        </div>
+      </div>
+      <div class="tms">
+      <figure class="tm rv">
+        <span class="tm-mark" aria-hidden="true">”</span>
+        <blockquote class="tm-quote tm-en" lang="en">
+          <p class="tm-l1">“We noticed a big change in how the company runs internally after working with Kosai.</p>
+          <p class="tm-l2">Professional, skilled work that deserves praise.”</p>
+        </blockquote>
+        <blockquote class="tm-quote tm-ar" lang="ar" dir="rtl">
+          <p class="tm-l1">لاحظنا تحول كبير في نظام عمل الشركة الداخلي بعد تعاملنا مع قصي</p>
+          <p class="tm-l2">احترافية و مهنيّة تستحق الإشادة</p>
+        </blockquote>
+        <p class="tm-tr tm-en"><small>Translated from Arabic</small></p>
+        <figcaption class="tm-by">
+          <span class="tm-avatar" aria-hidden="true" data-i18n="tm_ini">MA</span>
+          <span class="tm-who">
+            <b data-i18n="tm_name">Mohammad Alghazali Alrefai</b>
+            <span data-i18n="tm_role">Operations Manager, Sokoon Rental House</span>
+          </span>
+          <span class="tm-links">
+            <a class="chip-link" href="https://sokoonrental.com" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><span>sokoonrental.com</span><i>↗</i></a>
+            <a class="chip-link" href="https://www.instagram.com/sokoon.rh/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="dot"/></svg><span>Instagram</span><i>↗</i></a>
+          </span>
+        </figcaption>
+      </figure>
+      <figure class="tm rv">
+        <span class="tm-mark" aria-hidden="true">”</span>
+        <blockquote class="tm-quote tm-en" lang="en">
+          <p class="tm-l1">“Working with Kosai was effortless. I'd give a brief explanation, and he'd deliver something better than I imagined: exactly right, and fast.</p>
+          <p class="tm-l2">He just knows what he's doing.”</p>
+        </blockquote>
+        <blockquote class="tm-quote tm-ar" lang="ar" dir="rtl">
+          <p class="tm-l1">العمل مع قصي كان سلسًا تمامًا. كنت أشرح باختصار، فيسلّم شيئًا أفضل مما تخيّلت، دقيقًا تمامًا وسريعًا.</p>
+          <p class="tm-l2">إنه ببساطة يفهم ما يعمل به.</p>
+        </blockquote>
+        <p class="tm-tr tm-en"><small>Translated from Arabic</small></p>
+        <figcaption class="tm-by">
+          <span class="tm-avatar" aria-hidden="true" data-i18n="tm2_ini">HA</span>
+          <span class="tm-who">
+            <b data-i18n="tm2_name">Hassan Abdo</b>
+            <span data-i18n="tm2_role">Art Director</span>
+          </span>
+          <span class="tm-links">
+            <a class="chip-link" href="https://www.instagram.com/hassan97175" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="dot"/></svg><span>Instagram</span><i>↗</i></a>
+          </span>
+        </figcaption>
+      </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- pricing -->
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="label" data-i18n="pc_eye">Pricing</p>
+          <h2 data-i18n="pc_h">Rental software pricing</h2>
+        </div>
+      </div>
+      <p class="sub rv" data-i18n="pc_sub">Two packages, each with a one-time build price and a monthly plan. Built around how your business works, hosted and maintained for you. The code and data belong to you.</p>
+
+      <div class="pkgrid">
+        <!-- starter -->
+        <article class="pk rv">
+          <!-- a booking travels from the website to the calendar -->
+          <div class="pk-anim web" aria-hidden="true">
+            <div class="globe">
+              <svg viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="27"/>
+                <path d="M6 32h52M9.5 19h45M9.5 45h45"/>
+                <ellipse cx="32" cy="32" rx="27" ry="27"><animate attributeName="rx" values="27;0;27" dur="5s" repeatCount="indefinite"/></ellipse>
+                <ellipse cx="32" cy="32" rx="0" ry="27"><animate attributeName="rx" values="0;27;0" dur="5s" repeatCount="indefinite"/></ellipse>
+                <ellipse cx="32" cy="32" rx="14" ry="27"><animate attributeName="rx" values="14;27;0;14" keyTimes="0;.25;.75;1" dur="5s" repeatCount="indefinite"/></ellipse>
+              </svg>
+            </div>
+            <div class="wire"><i class="pkt"></i></div>
+            <div class="mcal">
+              <div class="cal-head"><span data-i18n="an_month">March</span><span class="cal-chip" data-i18n="an_booked">Booked</span></div>
+              <div class="cal-grid">
+                <i></i><i class="b"></i><i class="b"></i><i></i><i></i><i class="x"></i><i></i>
+                <i></i><i class="s s1"></i><i class="s s2"></i><i class="s s3"></i><i></i><i class="b"></i><i></i>
+                <i class="b"></i><i></i><i></i><i class="b"></i><i class="b"></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+          <div class="pk-head">
+            <span class="tier" data-i18n="tier1">Starter</span>
+            <h3 data-i18n="k1_t">Online Booking Site</h3>
+            <p class="for" data-i18n="k1_for">For rental shops taking bookings by phone, messages or a notebook, moving to online booking without double bookings.</p>
+          </div>
+          <div class="pk-price">
+            <span class="deal"><span data-i18n="deal">Pay yearly</span> <b>$300</b> <s>$360</s></span>
+            <span class="pp"><span class="amt">$1,000</span><span class="per" data-i18n="once">one-time</span></span>
+            <span class="plus">+</span>
+            <span class="pp"><span class="amt">$30</span><span class="per" data-i18n="mo">/month</span></span>
+          </div>
+          <div class="pk-feats">
+            <ul class="pk-top">
+              <li data-i18n="k1_a">Live availability calendar: customers only see free dates</li>
+              <li data-i18n="k1_b">Built-in protection against double bookings</li>
+              <li data-i18n="k1_c">Online card payments, deposit or full amount</li>
+              <li data-i18n="k1_d">Automatic confirmation and reminder emails</li>
+            </ul>
+          </div>
+          <details class="pk-more">
+            <summary><span class="rl-ico" aria-hidden="true">+</span><span class="o" data-i18n="more">More</span><span class="c" data-i18n="less">Less</span></summary>
+            <div class="pk-detail" data-i18n="k1_more">
+              <h4>Your website</h4>
+              <ul><li>Your own branding, on your own domain, on phones, tablets and computers</li><li>Categories and search so customers find what they need quickly</li></ul>
+              <h4>Online bookings</h4>
+              <ul><li>Customers pick their dates and book in a few steps</li><li>Your rules applied automatically: minimum rental period, and preparation time between rentals for cleaning or checks</li><li>Payments go straight into your own payment account</li></ul>
+              <h4>Your dashboard</h4>
+              <ul><li>All bookings in one calendar view</li><li>Add and edit items, prices and photos yourself</li><li>Mark items as picked up and returned</li><li>Add bookings you take by phone or in person, so the calendar stays accurate</li></ul>
+            </div>
+          </details>
+        </article>
+
+        <!-- advanced -->
+        <article class="pk feat rv">
+          <!-- the system as a map: everything wired to one server -->
+          <div class="pk-anim sys" aria-hidden="true">
+            <svg class="sys-lines"></svg>
+            <div class="sys-col">
+              <div class="sx serial" data-wire="in"><span class="tag-i"></span><span class="sn">CAM-0142</span><i class="led"></i></div>
+              <div class="sx bars" data-wire="in"><span class="code"></span><span class="beam"></span></div>
+              <div class="sx chart" data-wire="in"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="server">
+              <span class="u"><i></i><i></i><b></b></span>
+              <span class="u"><i></i><i></i><b></b></span>
+              <span class="u"><i></i><i></i><b></b></span>
+              <small data-i18n="an_srv">Server</small>
+            </div>
+            <div class="sys-col">
+              <div class="sx doc" data-wire="out"><span class="pg"><i></i><i></i><i></i></span><span class="st"><i data-i18n="an_q">Quote</i><i data-i18n="an_c">Contract</i><i data-i18n="an_inv">Invoice</i></span></div>
+              <div class="sx lines" data-wire="out">
+                <div class="ln r1"><span class="no">01</span><span class="st"><i data-i18n="an_bk">Booked</i><i data-i18n="an_out">Picked up</i><i data-i18n="an_in">Returned</i></span></div>
+                <div class="ln r2"><span class="no">02</span><span class="st"><i data-i18n="an_bk">Booked</i><i data-i18n="an_out">Picked up</i><i data-i18n="an_in">Returned</i></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="pk-head">
+            <span class="tier" data-i18n="tier2">Advanced</span>
+            <h3 data-i18n="k2_t">Advanced Rental System</h3>
+            <p class="for" data-i18n="k2_for">For rental businesses with a team, a large inventory, or a workflow that off-the-shelf software doesn't fit.</p>
+          </div>
+          <div class="pk-price">
+            <span class="deal"><span data-i18n="deal">Pay yearly</span> <b>$1,000</b> <s>$1,200</s></span>
+            <span class="pp"><span class="amt">$5,000</span><span class="per" data-i18n="once">one-time</span></span>
+            <span class="plus">+</span>
+            <span class="pp"><span class="amt">$100</span><span class="per" data-i18n="mo">/month</span></span>
+          </div>
+          <div class="pk-feats">
+            <p class="plus-line" data-i18n="k2_plus">Everything in the Online Booking Site, plus:</p>
+            <ul class="pk-top">
+              <li data-i18n="k2_a">Inventory by serial number and by quantity</li>
+              <li data-i18n="k2_b">Quote, contract and invoice in a few clicks, contracts signed on screen</li>
+              <li data-i18n="k2_c">Check-out and check-in with condition photos and barcode or QR scanning</li>
+              <li data-i18n="k2_d">Staff permissions, activity log, revenue and utilization reports</li>
+            </ul>
+          </div>
+          <details class="pk-more">
+            <summary><span class="rl-ico" aria-hidden="true">+</span><span class="o" data-i18n="more">More</span><span class="c" data-i18n="less">Less</span></summary>
+            <div class="pk-detail" data-i18n="k2_more">
+              <h4>Inventory</h4>
+              <ul><li>Kits and packages: when one part is out, the whole kit shows as unavailable</li><li>Maintenance and out-of-service status, so broken items can't be booked</li><li>A full history for every item: who rented it, when, and its condition</li></ul>
+              <h4>Payments and charges</h4>
+              <ul><li>Deposits tracked from payment to release</li><li>Late fees and damage charges added to the customer's invoice</li><li>Tax settings that match how your business charges tax</li></ul>
+              <h4>Customers and team</h4>
+              <ul><li>Internal notes on each customer</li><li>Approval needed for big discounts or cancelled invoices</li></ul>
+            </div>
+          </details>
+        </article>
+      </div>
+
+      <!-- comparison: no row repeats a line from the "More" lists -->
+      <div class="cmp rv">
+        <h3 class="cmp-h" data-i18n="cmp_h">Side by side</h3>
+        <table class="cmp-t">
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col"><span class="tier" data-i18n="tier1">Starter</span><b data-i18n="k1_t">Online Booking Site</b><small data-i18n="cmp_p1">$1,000 + $30/month</small></th>
+              <th scope="col" class="hl"><span class="tier" data-i18n="tier2">Advanced</span><b data-i18n="k2_t">Advanced Rental System</b><small data-i18n="cmp_p2">$5,000 + $100/month</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="grp"><th colspan="3" scope="colgroup" data-i18n="g1">Online booking</th></tr>
+            <tr><th scope="row" data-i18n="c1">Website, catalog and online booking</th><td><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c2">Live availability, no double bookings</th><td><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c3">Online card payments and deposits</th><td><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c4">Automatic confirmation and reminder emails</th><td><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr class="grp"><th colspan="3" scope="colgroup" data-i18n="g2">Inventory, contracts and team</th></tr>
+            <tr><th scope="row" data-i18n="c5">Inventory by serial number and by quantity</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c6">Quotes, contracts and invoices, with digital signatures</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c7">Check-out and check-in with condition photos</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c8">Barcode and QR scanning</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c9">Customer profiles, ID storage, blocklist</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c10">Staff accounts, permissions, activity log</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c11">Revenue, utilization and overdue reports</th><td><i class="n"><span class="vh" data-i18n="exc">Not included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr class="grp"><th colspan="3" scope="colgroup" data-i18n="g3">Launch and monthly plan</th></tr>
+            <tr><th scope="row" data-i18n="c12">Data import from your current system</th><td data-i18n="c12a">Catalog only</td><td class="hl" data-i18n="c12b">Items and customers</td></tr>
+            <tr><th scope="row" data-i18n="c13">Training</th><td data-i18n="c13a">1 session</td><td class="hl" data-i18n="c13b">Whole team</td></tr>
+            <tr><th scope="row" data-i18n="c14">Hosting, daily backups, security updates and bug fixes</th><td><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td><td class="hl"><i class="y"><span class="vh" data-i18n="inc">Included</span></i></td></tr>
+            <tr><th scope="row" data-i18n="c15">Support and small changes each month</th><td data-i18n="c15a">Up to 2 hours</td><td class="hl" data-i18n="c15b">Up to 8 hours</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms rv">
+        <p data-i18n="t_pay"><b>Payment:</b> 50% of the build price to start, 50% at launch. The monthly plan starts on launch day. Pay yearly: 12 months for the price of 10.</p>
+        <p data-i18n="t_add"><b>Add-ons, quoted per project:</b> WhatsApp booking notifications, export to your accounting software, a mobile app in the App Store and Google Play.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="sec-head rv">
+        <div>
+          <p class="label" data-i18n="faq_eye">FAQ</p>
+          <h2 data-i18n="faq_h">Common questions</h2>
+        </div>
+      </div>
+      <details><summary data-i18n="q1">What does the monthly plan cover?</summary><p data-i18n="a1">Hosting on secure cloud servers, daily backups, security updates and bug fixes, support by email or message, and small changes: up to 2 hours (Online Booking Site) or 8 hours (Advanced Rental System) a month. Extra time is billed hourly. New features are quoted separately before any work starts.</p></details>
+      <details><summary data-i18n="q2">How do we pay?</summary><p data-i18n="a2">50% of the build price to start, 50% at launch. Card (Visa / Mastercard), PayPal, bank transfer, Wise, Revolut, Payoneer, Paysera, or other methods on request. Invoice with a secure payment link. Payments go through a payment partner, so the receipt may show their name.</p></details>
+      <details><summary data-i18n="q3">Who owns the code and the data?</summary><p data-i18n="a3">You do. If you ever leave, your system and all its data are handed over to you.</p></details>
+      <details><summary data-i18n="q4">We don't use Odoo. Can you still help?</summary><p data-i18n="a4">Yes. Both packages run on their own, without Odoo.</p></details>
+      <details><summary data-i18n="q5">Which Odoo versions do you work with?</summary><p data-i18n="a5">Odoo 17, 18 and 19, Community or Enterprise, on Odoo.sh or your own server.</p></details>
+      <details><summary data-i18n="q7">When are you available?</summary><p data-i18n="a7">I reply within a day.</p></details>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="rv">
+        <h2 data-i18n="con_h">Tell me what's slowing you down.</h2>
+        <p class="sub" data-i18n="con_p">15 minute call or email. Reply within a day.</p>
+        <a class="mail" href="mailto:kosai@blasedoesit.com">kosai@blasedoesit.com</a>
+      </div>
+      <div class="rv">
+        <div class="ctas">
+          <a class="btn solid" href="https://cal.com/kosai/15min" target="_blank" rel="noopener" data-i18n="cta_call">Book a free 15 min call</a>
+        </div>
+        <div class="links">
+          <a class="ig-link" href="https://www.linkedin.com/in/kosai-alhafez-a48706445/" target="_blank" rel="noopener me"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.1" class="dot"/><path d="M8 11v5.5M12 16.5V11M12 13.6c0-1.6 1.1-2.6 2.4-2.6s2.1.9 2.1 2.6v2.9"/></svg><span>LinkedIn</span></a>
+          <a class="ig-link" href="https://github.com/BlaseDoesIt" target="_blank" rel="noopener me"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="dot" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg><span>GitHub</span></a>
+          <a class="ig-link" href="https://www.instagram.com/kosaialhafez/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="dot"/></svg><span>Instagram</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span data-i18n="foot">© 2026 MHD Kosai Alhafez</span><a class="other-link" href="/global/other/" data-href-ar="/gulf/other/?lang=ar" data-i18n="other_link">Other work</a></div>
+</footer>
+
+<script src="/site-ar.js?v=1"></script>
+<script src="/site.js?v=1"></script>
 </body>
 </html>
