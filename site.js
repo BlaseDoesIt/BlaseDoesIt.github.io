@@ -1,4 +1,5 @@
-// One-page site: Language menu (English / Arabic), nav state, scroll reveal, project counter, platform map.
+// Shared by every page: Language menu (English / Arabic), nav state, scroll reveal, counters.
+// On the home page also the Ettenda map and the Advanced package's animation.
 (function(){
   const root = document.documentElement;
   const AR = window.AR || {};
@@ -9,7 +10,8 @@
   imgs.forEach(i => { i.dataset.srcEn = i.getAttribute("src"); });
   const links = document.querySelectorAll("a[data-href-ar]");
   links.forEach(a => { a.dataset.hrefEn = a.getAttribute("href"); });
-  const TITLES = {en: "Blase Does It | Rental systems developer", ar: "Blase Does It | مطوّر أنظمة تأجير"};
+  // page titles: from <html data-title-en / data-title-ar>, else the home page's
+  const TITLES = {en: root.dataset.titleEn || "Blase Does It | Rental systems developer", ar: root.dataset.titleAr || "Blase Does It | مطوّر أنظمة تأجير"};
 
   // ---------- language ----------
   const btn = document.getElementById("langBtn");
@@ -107,9 +109,9 @@
 
   // small Ettenda map: each node to every id in its data-to
   const map = document.getElementById("map");
-  const mapSvg = map.querySelector(".map-lines");
+  const mapSvg = map && map.querySelector(".map-lines");
   const mapWires = [];
-  map.querySelectorAll("[data-to]").forEach(from => {
+  if (map) map.querySelectorAll("[data-to]").forEach(from => {
     from.dataset.to.split(/\s+/).forEach(id => {
       const to = document.getElementById(id);
       if (to) mapWires.push(wire(mapSvg, from, to, 2, mapWires.length * 0.35));
@@ -119,20 +121,20 @@
 
   // Advanced package: parts on the left report in, parts on the right come out
   const sys = document.querySelector(".pk-anim.sys");
-  const sysSvg = sys.querySelector(".sys-lines");
-  const server = sys.querySelector(".server");
-  const sysWires = [...sys.querySelectorAll("[data-wire]")].map((n, i) =>
-    n.dataset.wire === "in" ? wire(sysSvg, n, server, 1.6, i * 0.4) : wire(sysSvg, server, n, 1.6, i * 0.4));
+  const sysSvg = sys && sys.querySelector(".sys-lines");
+  const server = sys && sys.querySelector(".server");
+  const sysWires = sys ? [...sys.querySelectorAll("[data-wire]")].map((n, i) =>
+    n.dataset.wire === "in" ? wire(sysSvg, n, server, 1.6, i * 0.4) : wire(sysSvg, server, n, 1.6, i * 0.4)) : [];
 
   function drawMap(){
-    layout(map, mapSvg, mapWires, false);
-    layout(sys, sysSvg, sysWires, true);
+    if (map) layout(map, mapSvg, mapWires, false);
+    if (sys) layout(sys, sysSvg, sysWires, true);
   }
   window.addEventListener("resize", drawMap);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawMap);
 
   // ---------- reveal on scroll, staggered inside grids ----------
-  document.querySelectorAll(".hero2 .wrap, .pgrid, .why3, .tms, .pkgrid, .ett-grid, .fin-grid, .contact-grid").forEach(p => {
+  document.querySelectorAll(".hero2 .wrap, .pgrid, .why3, .tms, .pkgrid, .ett-grid, .fin-grid, .contact-grid, .side-grid").forEach(p => {
     [...p.children].filter(c => c.classList.contains("rv")).forEach((c, i) => c.style.setProperty("--d", (i * 110) + "ms"));
   });
   document.querySelectorAll(".cmp-t tbody tr").forEach((tr, i) => tr.style.setProperty("--r", i));
@@ -158,11 +160,13 @@
     watched.forEach(el => io.observe(el));
   }
 
-  // ---------- start language: ?lang=, then the last choice, then the browser's language ----------
-  let start = "en";
+  // ---------- start language: ?lang= (also from /ar and /en, and kept for the next pages),
+  // then the last choice, then the browser's language ----------
+  let start = "en", fromLink = false;
   try {
     const q = new URLSearchParams(location.search).get("lang");
-    start = q || localStorage.getItem("lang") || ((navigator.language || "").startsWith("ar") ? "ar" : "en");
+    fromLink = q === "ar" || q === "en";
+    start = (fromLink && q) || localStorage.getItem("lang") || ((navigator.language || "").startsWith("ar") ? "ar" : "en");
   } catch (e) {}
-  setLang(start === "ar" ? "ar" : "en", false);
+  setLang(start === "ar" ? "ar" : "en", fromLink);
 })();
